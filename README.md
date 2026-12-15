@@ -1,8 +1,7 @@
 
 <div align="center">
-  <img src="hamza_github_pixel_banner.png" width="100%">
+  <img src="./hamza_github_pixel_banner.png" width="100%">
 </div>
-
 
 
 
