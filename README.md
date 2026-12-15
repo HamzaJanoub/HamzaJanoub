@@ -8,7 +8,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d0d1a,50:6d28d9,100:a855f7&text=Hamza%20Janoub&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=Web%20Developer%20%7C%20Sale%2C%20Morocco&descSize=18&descAlignY=58" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=700&height=60&lines=Hi+%F0%9F%91%8B+I'm+Hamza;Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+[Your+Stack];Open+to+Opportunities" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=700&height=60&lines=Hi+%F0%9F%91%8B+I'm+Hamza;Web+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+;Open+to+Opportunities" alt="Typing SVG" />
 
 I build responsive websites with **HTML, CSS and JavaScript**.
 Looking for **[an internship / a junior position]** where I can learn from a real team.
