@@ -23,9 +23,14 @@ Looking for **[an internship / a junior position]** where I can learn from a rea
 
 ## 🔭 What I'm Doing Now
 
-- 🌱 Learning **[JavaScript / CSS / HTML]** and building real projects
-- 🎓 Studying at **[YouCode]**
-- 🎯 Looking for a **[web development internship]**
+- 🌱 Exploring **JavaScript, HTML & CSS** and building cool projects.
+- 🎓 Currently studying at **[YouCode](https://youcode.ma/)**.
+- 💻 Improving my skills in **Full-Stack Web Development**.
+- 🎯 On the journey to becoming a **Full-Stack Developer**.
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=500&lines=Always+learning+%F0%9F%8C%B1;Always+building+%F0%9F%92%BB;Always+improving+%E2%9A%A1" alt="Typing SVG" />
+</p>
 
 ## 📂 Projects
 
