@@ -1,35 +1,78 @@
-# Hi, I'm Hamza Janoub 👋
+<div align="center">
 
-**[Your title, e.g. Full-Stack Developer]** based in Casablanca, Morocco 🇲🇦
-I build clean, scalable web applications and enjoy turning ideas into reliable products.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=58AEFF&center=true&vCenter=true&width=700&height=70&lines=Hi+%F0%9F%91%8B+I'm+Hamza+Janoub;[Your+Title]+Developer;HTML+%7C+CSS+%7C+JavaScript+%7C+[Your+Stack];Open+to+Opportunities" alt="Typing SVG" />
 
-## 🚀 About Me
-- 🔭 Currently working on: **[project / company]**
-- 🌱 Currently learning: **[e.g. TypeScript, Docker, System Design]**
-- 💬 Ask me about: **[e.g. React, Node.js, APIs]**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio.com)
+
+![Profile views](https://komarev.com/ghpvc/?username=HamzaJanoub&label=Profile%20views&color=0e75b6&style=flat)
+
+</div>
+
+## 👨‍💻 About Me
+
+I'm a **[Your Title]** based in **Casablanca, Morocco 🇲🇦**.
+I build responsive, clean web applications and I'm looking for **[an internship / a junior position]** where I can grow with a real team.
+
+- 🔭 Currently working on: **[project]**
+- 🌱 Currently learning: **[TypeScript / React / Node.js ...]**
+- 💬 Ask me about: **[topics]**
 - 🌍 Languages: Arabic, French, English
-- 📫 Reach me: **[your email]**
 
 ## 🛠️ Tech Stack
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Frontend**
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40"/>
+</p>
+
+**Backend & Databases**
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
+</p>
+
+**Tools**
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40"/>
+</p>
 
 ## 📌 Featured Projects
-| Project | Description | Stack |
-|---|---|---|
-| [Project 1](https://github.com/HamzaJanoub/project1) | Short one-line description | React, Node.js |
-| [Project 2](https://github.com/HamzaJanoub/project2) | Short one-line description | Python, FastAPI |
+
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **Project 1** | One-line: what it does & for whom | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/project1) · [Live](https://example.com) |
+| **Project 2** | One-line: what it does & for whom | React, Tailwind | [Code](https://github.com/HamzaJanoub/project2) · [Live](https://example.com) |
+| **Project 3** | One-line: what it does & for whom | Node.js, MySQL | [Code](https://github.com/HamzaJanoub/project3) · [Live](https://example.com) |
 
 ## 📊 GitHub Stats
-![Hamza's GitHub stats](https://github-readme-stats.vercel.app/api?username=HamzaJanoub&show_icons=true&theme=default)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanoub&layout=compact)
 
-## 🤝 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=HamzaJanoub&show_icons=true&theme=radical)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanoub&layout=compact&theme=radical)
+
+![Streak](https://streak-stats.demolab.com/?user=HamzaJanoub&theme=radical)
+
+</div>
+
+## 🏆 Trophies
+
+<div align="center">
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=HamzaJanoub&theme=radical&no-frame=true&row=1&column=6)
+
+</div>
+
+## 📫 Contact
+
+Open to opportunities. Let's connect on [LinkedIn](https://www.linkedin.com/in/your-profile/) or send me an email at **your@email.com**.
