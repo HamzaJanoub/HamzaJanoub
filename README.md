@@ -61,6 +61,6 @@ Looking for **[an internship / a junior position]** where I can learn from a rea
 
 ## 📫 Contact
 
-Let's connect on [LinkedIn](https://www.linkedin.com/in/your-profile/) or email me at **your@email.com**.
+Let's connect on [LinkedIn](https://www.linkedin.com/in/hamza-janoub-11457644b/) or email me at **hamzajanoub3@gmail.com**.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:a855f7,50:6d28d9,100:0d0d1a&section=footer" width="100%" alt="footer" />
