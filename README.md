@@ -1,7 +1,6 @@
 
 <div align="center">
-
-  <img src="./<img width="1672" height="461" alt="hamza_github_pixel_banner" src="https://github.com/user-attachments/assets/fb5246a4-b3aa-4536-86ec-0220edc399e9" />
+<img width="1672" height="461" alt="hamza_github_pixel_banner" src="https://github.com/user-attachments/assets/fb5246a4-b3aa-4536-86ec-0220edc399e9" />
 </div>
 
 
