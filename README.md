@@ -17,9 +17,9 @@
 I build responsive websites with **HTML, CSS and JavaScript**.
 Looking for **[an internship / a junior position]** where I can learn from a real team.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-profile/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-janoub-11457644b/)
 [![GitHub](https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HamzaJanoub)
-[![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzajanoub3@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=HamzaJanoub&label=Profile%20views&color=7c3aed&style=flat)
 
@@ -35,8 +35,8 @@ Looking for **[an internship / a junior position]** where I can learn from a rea
 
 | Project | Description | Stack | Links |
 |---|---|---|---|
-| **[Project 1]** | What it does, in one line | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/project1) · [Live](https://example.com) |
-| **[Project 2]** | What it does, in one line | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/project2) · [Live](https://example.com) |
+| **[Smart Stream]** | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/smart-stream) |
+| **[FloraDesck]** | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/Floradesk) |
 
 ## 🛠️ Skills
 
