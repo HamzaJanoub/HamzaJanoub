@@ -31,5 +31,5 @@ I build clean, scalable web applications and enjoy turning ideas into reliable p
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanoub&layout=compact)
 
 ## 🤝 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/hamza-janoub-11457644b/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamza-janoub-11457644b)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzajanoub3@gmail.com)
