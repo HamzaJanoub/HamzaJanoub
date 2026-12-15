@@ -56,13 +56,6 @@ Looking for **[an internship / a junior position]** where I can learn from a rea
 
 </div>
 
-## 🏆 Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=HamzaJanoub&theme=dracula&no-frame=true&row=1&column=6)
-
-</div>
 
 ## 📫 Contact
 
