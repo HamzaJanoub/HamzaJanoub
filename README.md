@@ -1,3 +1,14 @@
+
+<div align="center">
+  <img src="hamza_github_pixel_banner.png" width="100%">
+</div>
+
+
+
+
+
+
+
 # Hi, I'm Hamza Janoub 👋
 
 **[Hamza Janoub, Full-Stack Developer]** based in sale, Morocco 🇲🇦
