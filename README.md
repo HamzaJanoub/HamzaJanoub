@@ -23,12 +23,13 @@ I build clean, scalable web applications and enjoy turning ideas into reliable p
 ## 📌 Featured Projects
 | Project | Description | Stack |
 |---|---|---|
-| [Project 1](https://github.com/HamzaJanoub/smart-stream) | Short one-line description | HTML,tailwind, Node.js |
-| [Project 2](https://github.com/HamzaJanoub/Floradesk) | Short one-line description | HTML,tailwind, Node.js |
+| [SMART - STREAM](https://github.com/HamzaJanoub/smart-stream) | Short one-line description | HTML,tailwind, Node.js |
+| [FloraDesk](https://github.com/HamzaJanoub/Floradesk) | Short one-line description | HTML,tailwind, Node.js |
 
 ## 📊 GitHub Stats
 ![Hamza's GitHub stats](https://github-readme-stats.vercel.app/api?username=HamzaJanoub&show_icons=true&theme=default)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaJanoub&layout=compact)
+![Profile views](https://komarev.com/ghpvc/?username=HamzaJanoub-codes&label=Profile%20views&color=0e75b6&style=flat)
 
 ## 🤝 Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamza-janoub-11457644b)
