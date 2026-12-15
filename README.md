@@ -17,22 +17,22 @@ Looking for **[an internship / a junior position]** where I can learn from a rea
 [![GitHub](https://img.shields.io/badge/GitHub-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HamzaJanoub)
 [![Email](https://img.shields.io/badge/Email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamzajanoub3@gmail.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=HamzaJanoub&label=Profile%20views&color=7c3aed&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=HamzaJanoub&label=PROFILE+VIEWS&color=7c3aed&style=flat-square)
 
 </div>
 
 ## 🔭 What I'm Doing Now
 
-- 🌱 Learning **[JavaScript / React / Node.js]** and building real projects
-- 🎓 Studying at **[your school / bootcamp]**
+- 🌱 Learning **[JavaScript / CSS / HTML]** and building real projects
+- 🎓 Studying at **[YouCode]**
 - 🎯 Looking for a **[web development internship]**
 
 ## 📂 Projects
 
-| Project | Description | Stack | Links |
-|---|---|---|---|
-| **[Smart Stream]** | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/smart-stream) |
-| **[FloraDesck]** | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/Floradesk) |
+| Project | Description | Stack |
+|---|---|---|
+| **[Smart Stream]** | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/smart-stream) 
+| **[FloraDesck]** | HTML, CSS, JS | [Code](https://github.com/HamzaJanoub/Floradesk) 
 
 ## 🛠️ Skills
 
